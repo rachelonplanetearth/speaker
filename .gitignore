@@ -42,9 +42,12 @@ Thumbs.db
 *.mp3
 *.ogg
 
-# Soundfonts (keep structure, ignore large files if needed)
-# Uncomment if you want to ignore soundfont files
-# *.sf2
+# Soundfonts and downloaded packages
+*.sf2
+*.zip
+GeneralUser-GS/
+GeneralUser_GS*/
+FluidR3_GM*/
 
 # Logs
 *.log
